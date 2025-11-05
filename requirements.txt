@@ -1,0 +1,24 @@
+# Core tools
+fastapi
+uvicorn
+python-dotenv
+
+# Agent framework
+crewai
+langchain
+langchain-community
+langchain-core
+
+# Google API & Gemini
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+google.generativeai
+langchain-google-genai
+
+# Utilities
+pydantic
+jinja2
+chromadb
+tld>=0.13

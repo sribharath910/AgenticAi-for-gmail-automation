@@ -1,0 +1,122 @@
+{
+    "email_rules": {
+        "priority_keywords": {
+            "high": [
+                "urgent",
+                "asap",
+                "emergency",
+                "deadline",
+                "critical",
+                "immediate",
+                "priority",
+                "important",
+                "time-sensitive",
+                "action-required"
+            ],
+            "medium": [
+                "meeting",
+                "review",
+                "update",
+                "follow-up",
+                "schedule",
+                "project",
+                "task",
+                "report",
+                "status",
+                "feedback"
+            ],
+            "low": [
+                "newsletter",
+                "subscription",
+                "promotion",
+                "marketing",
+                "announcement",
+                "invite",
+                "survey",
+                "social",
+                "digest",
+                "update"
+            ]
+        },
+        "auto_reply_settings": {
+            "enabled": true,
+            "working_hours": {
+                "enabled": true,
+                "start": "09:00",
+                "end": "17:00",
+                "timezone": "UTC"
+            },
+            "vacation_mode": false,
+            "vacation_message": "I'm currently out of office and will return on [date]."
+        },
+        "label_rules": {
+            "custom_labels": {
+                "Work/Projects": [
+                    "project",
+                    "task",
+                    "deadline",
+                    "meeting"
+                ],
+                "Updates/Reports": [
+                    "report",
+                    "update",
+                    "status",
+                    "review"
+                ],
+                "Urgent/Important": [
+                    "urgent",
+                    "asap",
+                    "critical",
+                    "immediate"
+                ],
+                "Newsletters": [
+                    "newsletter",
+                    "digest",
+                    "subscription"
+                ],
+                "Personal": [
+                    "personal",
+                    "private",
+                    "confidential"
+                ]
+            },
+            "sender_based_labels": true,
+            "auto_categorize": true,
+            "use_nested_labels": true
+        },
+        "folder_structure": {
+            "use_nested_labels": true,
+            "custom_hierarchy": {}
+        }
+    },
+    "sender_preferences": {
+        "vip_senders": [
+            "boss@company.com",
+            "manager@company.com",
+            "team-lead@company.com"
+        ],
+        "blocked_senders": [
+            "spam@example.com",
+            "phishing@example.com",
+            "scam@example.com"
+        ],
+        "custom_rules": {}
+    },
+    "auto_archive": {
+        "enabled": true,
+        "rules": {
+            "promotions_after_days": 7,
+            "read_emails_after_days": 30,
+            "newsletters_after_days": 14
+        }
+    },
+    "notification_preferences": {
+        "urgent_only": false,
+        "vip_senders_only": false,
+        "quiet_hours": {
+            "enabled": false,
+            "start": "22:00",
+            "end": "06:00"
+        }
+    }
+}
